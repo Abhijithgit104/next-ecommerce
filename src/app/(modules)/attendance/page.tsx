@@ -1,7 +1,7 @@
 import React from 'react'
 
-export default function Attendanvce() {
+export default function Attendance() {
   return (
-    <div>Attendanvce</div>
+    <div>Attendance</div>
   )
 }
